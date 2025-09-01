@@ -1,0 +1,123 @@
+<html>
+    <head>
+      <title>ONLINE SHOPPING</title>
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+      <!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+
+<!-- Popper JS -->
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- A grey horizontal navbar that becomes vertical on small screens -->
+
+</head>
+
+<body>
+
+<header><h1>ONLINE SHOPPING</h1></header>
+
+<nav class="navbar navbar-expand-md bg-dark navbar-dark" style="width:960px;margin:auto;">
+  <!-- Brand -->
+  <a class="navbar-brand" href="#"></a>
+
+  <!-- Toggler/collapsibe Button -->
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Navbar links -->
+  <div class="collapse navbar-collapse" id="collapsibleNavbar">
+    <ul class="navbar-nav">
+    
+    <li class="nav-item">
+        <a class="nav-link  btn btn-primary" role="button" onclick="displayItems(1)">HOME APPLIANCES</a>
+      </li>
+        <li class="nav-item dropdown">
+        <a class="nav-link btn btn-primary dropdown-toggle" role="button" data-toggle="dropdown">CLOTHING</a>
+      <div class="dropdown-menu">
+        <a class="dropdown-item" role="button" onclick="displayItems(2)">MEN'S WEAR</a>
+        <a class="dropdown-item" role="button" onclick="displayItems(3)">WOMEN'S WEAR</a>
+        </div>
+      </li>
+       <li class="nav-item">
+        <a class="nav-link  btn btn-primary" role="button" onclick="displayItems(4)">FOOD</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link  btn btn-primary" role="button" onclick="displayItems(5)">BOOKS</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<div class="myRow" style="width:960px;margin:auto;">
+<div id="demo" class="carousel slide" data-ride="carousel">
+
+  <!-- Indicators -->
+  <ul class="carousel-indicators">
+    <li data-target="#demo" data-slide-to="0" class="active"></li>
+    <li data-target="#demo" data-slide-to="1"></li>
+    <li data-target="#demo" data-slide-to="2"></li> <br>
+    <li data-target="#demo" data-slide-to="3"></li>
+    <li data-target="#demo" data-slide-to="4"></li>
+  
+  </ul>
+
+  <!-- The slideshow -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+     
+         <img src="images/Iron box.jpg" alt="Iron box">
+         <img src="images/Electric cooker.jpg" alt="Electric cooker"> <br>
+         <img src="images/Oven.jpg" alt="Oven">
+         <img src="images/Refrigerator.jpg" alt="Refrigerator">
+    </div>
+    <div class="carousel-item">
+      <img src="images/Sofa.jpg" alt="Sofa">
+      <img src="images/AC.jpg" alt="AC"> <br>
+      <img src="images/Chudi.jpg" alt="Chudi">
+      <img src="images/Saree.jpg" alt="Saree">
+    </div>
+       <div class="carousel-item">
+      <img src="images/Kurti.jpg" alt="Kurti">
+      <img src="images/Women Handbag.jpg" alt="Women handbag"> <br>
+      <img src="images/Women Tshirts.jpg" alt="Women Tshirts">
+      <img src="images/Women watch.jpg" alt="Women watch">
+    </div>
+    <div class="carousel-item">
+      <img src="images/Men Jacket.jpg" alt="Men Jacket">
+      <img src="images/Men Jeans.jpg" alt="Men Jeans"> <br>
+      <img src="images/Men Shirt.jpg" alt="Men Shirt">
+      <img src="images/Men Shoes.jpg" alt="Men Shoes">
+ </div>
+    <div class="carousel-item">
+      <img src="images/Burger.jpg" alt="Burger">
+      <img src="images/Chappathi.jpg" alt="Chappathi"> <br>
+      <img src="images/Coffee.jpg" alt="Coffee">
+      <img src="images/Mutton Biryani.jpg" alt="Mutton Biryani">
+    </div>
+  </div>
+  
+  <!-- Left and right controls -->
+  <a class="carousel-control-prev" href="#demo" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#demo" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+
+</div>
+</div>
+<div id="myMail-ID"><span>nithi.gowri89@gmail.com</span></div>
+<div id="flexOutput"></div>
+<div id="finalBill"></div>
+<script src="js/Myapp.js"></script>
+</body>
+</html>

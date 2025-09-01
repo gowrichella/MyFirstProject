@@ -1,0 +1,206 @@
+header
+{
+ width: 960px;
+  height: 200px;
+  box-sizing: border-box;
+  margin: 0px auto;
+  border: 2px solid red;
+  background-color: orange;
+  background-position: right;
+  
+}
+
+
+#flexOutput
+{
+	padding:0px;
+
+}
+
+#flexContainer
+{
+	height:230px;
+	overflow-y:auto;
+	position:fixed;
+	top:0px;
+	right:10px;
+	display:flex;
+	flex-direction:column;
+	width:340px;
+	padding:0px;
+	box-sizing:border-box;
+	z-index:4;
+	
+}
+
+#flexContainer H2
+{
+	align-self:flex-start;
+	color:red;
+	margin:0px;
+	padding:0px;
+	width:320px;
+	
+	
+}
+
+#flexContainer div
+{
+	width:300px;
+	border:1px solid red;
+	border-radius:3%;
+	background-image:linear-gradient(to right bottom,orange,yellow);
+	height:200px;
+	padding:20px;
+	box-sizing:border-box;
+	margin:0px;
+	
+	
+}
+
+#flexContainer hr
+{
+	margin:0px;
+	padding:0px;
+	
+	
+}
+
+#flexContainer button
+{
+	float:right;
+	margin:auto 5px auto auto;
+	
+}
+
+#flexContainer #buttons
+{
+	padding:0px;
+	height:auto;
+	
+}
+
+#finalBill
+{
+	padding:0px;
+	width:500px;
+	box-sizing:border-box;
+	height:400px;
+	overflow-y:auto;
+	position: fixed;
+	top:10px;
+	left:400px;
+	display:none;
+	background-color: brown;
+
+}
+
+.table-product-heading
+{
+	width:150px;
+	height:50px;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+	text-align: center;
+}
+.table-items-heading
+{
+	width:150px;
+	height:150px;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+	text-align:center;
+
+}
+.table-product-items
+{
+	width:50px;
+	height:140px;
+	text-align:center;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+
+
+}
+
+.table-product-total
+{
+	width:70px;
+	padding:20px;
+	text-align: center;
+	height:140px;
+	box-sizing:border-box;
+	color:white;
+
+}
+.table-toal-heading
+{
+	width: 70px;
+	height:50px;
+	padding:20px;
+	box-sizing: border-box;
+	color:white;
+	text-align: center;
+}
+
+#billTable table
+{
+	width:310px;
+	height:auto;
+	margin:auto;
+	border:1px solid white;
+	border-collapse:collapse;
+}
+
+#billTable th,td
+{
+color:white;
+border:1px solid white;
+font-weight:600px;
+
+}
+
+#finalBill #buttons2
+{
+	width:400px;
+	height:50px;
+	padding:0px;
+	box-sizing: border-box;
+	
+}
+
+#buttons2 #backToCart
+{
+	float:left;
+	margin:0px 0px 10px auto;
+	height:50px;
+
+}
+
+#buttons2 #pay
+{
+	float:right;
+	margin:0px 10px auto;
+	
+}
+
+.carousel-item img {
+    width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  border:2px solid red;
+  margin: 10px;;
+  margin-bottom:10px;
+  padding: 10px;
+background-color: blue;
+    }
+
+.carousel-item{
+	background-color:violet;
+	text-align:center;
+}
+

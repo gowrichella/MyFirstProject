@@ -1,0 +1,200 @@
+
+[
+{
+"filter_id":1,
+"products":[{
+             "product_id":10,
+             "product_name":"Iron box",
+             "imgSrc":"images/Iron box.jpg",
+             "price":5000
+             },
+             {
+             "product_id":11,
+             "product_name":"Electric Cooker",
+             "imgSrc":"images/Electric cooker.jpg",
+             "price":4500
+             },
+             {
+             "product_id":13,
+             "product_name":"Oven",
+             "imgSrc":"images/Oven.jpg",
+             "price":5000
+             },
+             {
+             "product_id":14,
+             "product_name":"Refrigerator",
+             "imgSrc":"images/Refrigerator.jpg",
+             "price":18000
+             },
+             {
+             "product_id":15,
+             "product_name":"Sofa",
+             "imgSrc":"images/sofa.jpg",
+             "price":10000
+             },
+             {
+             "product_id":16,
+             "product_name":"AC",
+             "imgSrc":"images/AC.jpg",
+             "price":40000
+             }]
+ },
+ {
+ "filter_id":2,
+ "products":[{
+            "product_id":17,
+            "product_name":"Men Jacket",
+            "imgSrc":"images/Men Jacket.jpg",
+            "price":3000
+            },
+            {
+            "product_id":18,
+            "product_name":"Full hand T Shirt",
+            "imgSrc":"images/Mens tshirt.jpg",
+            "price":1999
+            },
+            {
+            "product_id":19,
+            "product_name":"Men Jeans",
+            "imgSrc":"images/Men jeans.jpg",
+            "price":1500
+            },
+            {
+            "product_id":20,
+            "product_name":"Men Shirt",
+            "imgSrc":"images/Men Shirt.jpg",
+            "price":600
+            },
+            {
+            "product_id":21,
+            "product_name":"Men shoes",
+            "imgSrc":"images/Men Shoes.jpg",
+            "price":999
+            },
+            {
+            "product_id":22,
+            "product_name":"Men Watch",
+            "imgSrc":"images/Men watch.jpg",
+            "price":5000
+            }]
+            
+ },
+ {
+ "filter_id":3,
+ "products":[{
+             "product_id":23,
+             "product_name":"Chudi",
+             "imgSrc":"images/Chudi.jpg",
+             "price":800
+             },
+             {
+             "product_id":24,
+             "product_name":"Women Kurti",
+             "imgSrc":"images/Kurti.jpg",
+             "price":1000
+             },
+             {
+             "product_id":25,
+             "product_name":"Women Saree",
+             "imgSrc":"images/Saree.jpg",
+             "price":1000
+             },
+             {
+             "product_id":26,
+             "product_name":"Women Watch",
+             "imgSrc":"images/Women watch.jpg",
+             "price":3000
+             },
+             {
+             "product_id":27,
+             "product_name":"Handbag",
+             "imgSrc":"images/Women Handbag.jpg",
+             "price":500
+             },
+             {
+             "product_id":28,
+             "product_name":"Women Tshirts",
+             "imgSrc":"images/Women Tshirts.jpg",
+             "price":700
+             }]
+ },
+ {
+ "filter_id":4,
+ "products":[{
+              "product_id":29,
+              "product_name":"Burger",
+              "imgSrc":"images/Burger.jpg",
+              "price":350
+              },
+              {
+              "product_id":30,
+              "product_name":"Dosa",
+              "imgSrc":"images/Dosa.jpg",
+              "price":150
+              },
+              {
+              "product_id":31,
+              "product_name":"Chappathi",
+              "imgSrc":"images/Chappathi.jpg",
+              "price":150
+              },
+              {
+              "product_id":32,
+              "product_name":"Pizza",
+              "imgSrc":"images/Pizza.jpg",
+              "price":399
+              },
+              {
+              "product_id":33,
+              "product_name":"Icecream",
+              "imgSrc":"images/Icecream.jpg",
+              "price":300
+              },
+              {
+              "product_id":34,
+              "product_name":"Mutton Biryani",
+              "imgSrc":"images/Mutton Biryani.jpg",
+              "price":350
+              }]
+ },
+ {
+ "filter_id":5,
+ "products":[{
+              "product_id":35,
+              "product_name":"Harry Potter",
+              "imgSrc":"images/Harry Potter.jpg",
+              "price":100
+              },
+              {
+              "product_id":36,
+              "product_name":"Nancy Drew",
+              "imgSrc":"images/Nancy Drew.jpg",
+              "price":199
+              },
+              {
+              "product_id":37,
+              "product_name":"Sherlock Holmes",
+              "imgSrc":"images/Sherlock Holmes.jpg",
+              "price":499
+              },
+              {
+              "product_id":38,
+              "product_name":"Engineering Maths",
+              "imgSrc":"images/maths book.jpg",
+              "price":499
+              },
+              {
+              "product_id":39,
+              "product_name":"Engineering Physics",
+              "imgSrc":"images/Engineering Physics.jpg",
+              "price":399
+              },
+              {
+              "product_id":40,
+              "product_name":"Grammar Book",
+              "imgSrc":"images/Grammer book.jpg",
+              "price":399
+              }]
+ 
+}
+]
